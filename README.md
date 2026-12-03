@@ -4,3 +4,13 @@
 ## 1 การติดตั้ง VPN
 
 ในการติดตั้ง VPN แบ่งเป็น 2 ขั้นตอน คือติดตั้ง Wireguard VPN Client
+
+### 1.1 Wireguard
+
+### 1.2 Tailscale
+
+
+## 2. MQTT Broker
+
+## 3. Node-Red
+
