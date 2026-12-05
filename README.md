@@ -18,7 +18,12 @@ Virtual Private Server ระบบคอมพิวเตอร์แม่ข
 
 #### การติดตั้ง
 
-Download Wireguard จาก https://wireguared.com/download
+Download Wireguard จาก https://download.wireguard.com/windows-client/
+
+หลังจากติดตั้งเสร็จ เปิด  notepad แล้ว copy ข้อความที่ได้จากในเมล์ที่ได้รับจากอ.ผู้สอน
+
+แล้ว import file แล้ว activate การเชื่อมต่อ
+
 
   
 
